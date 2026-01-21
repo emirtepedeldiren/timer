@@ -1,8 +1,8 @@
-import time #Geri sayarken aralardaki duraksama aralığı = time.sleep(duraksama)
-import sys # sys.stdout.write satırı döngü değiştikçe başa alır. sys.stdout.flush() gelen değeri hemen ekrana yazdırır.
+import time
+import sys
 
-def geri_say(saniye):
-    for i in range(saniye,0,-1):
+def timer(second):
+    for i in range(second,0,-1):
         sys.stdout.write(f"\r{i}")
         sys.stdout.flush()
         time.sleep(1)
@@ -10,5 +10,5 @@ def geri_say(saniye):
     sys.stdout.write("\r0\n")
     sys.stdout.flush()
 
-saniye = int(input("Kaç saniye: "))
-geri_say(saniye)
+second = int(input("How many seconds: "))
+timer(second)
